@@ -15,11 +15,11 @@ You fix one bug and two old features break. Every change gets tested by tapping 
 ## Install just this set
 
 ```bash
-npx skills add off-grid-ai/skills --skill test-like-a-user bug-trap dont-break-it fix-it-for-real click-everything
+npx skills add wednesday-solutions/alfred --skill test-like-a-user bug-trap dont-break-it fix-it-for-real click-everything
 ```
 
-Claude Code: `/plugin marketplace add off-grid-ai/skills` then `/plugin install off-grid-testing@off-grid-ai`.
-Codex: `codex plugin marketplace add off-grid-ai/skills` then `codex plugin add off-grid-testing@off-grid-ai`.
+Claude Code: `/plugin marketplace add wednesday-solutions/alfred` then `/plugin install alfred-testing@alfred`.
+Codex: `codex plugin marketplace add wednesday-solutions/alfred` then `codex plugin add alfred-testing@alfred`.
 
 Some of these skills call skills in other sets. To get everything working together, install every set (see the main README).
 

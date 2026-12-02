@@ -15,11 +15,11 @@ You inherit a codebase nobody fully understands, and every change is a guess. Yo
 ## Install just this set
 
 ```bash
-npx skills add off-grid-ai/skills --skill learn-this-codebase blast-radius tests-for-old-code audit-a-module stay-in-the-lines plan-from-scratch deploy-without-fear
+npx skills add wednesday-solutions/alfred --skill learn-this-codebase blast-radius tests-for-old-code audit-a-module stay-in-the-lines plan-from-scratch deploy-without-fear
 ```
 
-Claude Code: `/plugin marketplace add off-grid-ai/skills` then `/plugin install off-grid-codebase@off-grid-ai`.
-Codex: `codex plugin marketplace add off-grid-ai/skills` then `codex plugin add off-grid-codebase@off-grid-ai`.
+Claude Code: `/plugin marketplace add wednesday-solutions/alfred` then `/plugin install alfred-codebase@alfred`.
+Codex: `codex plugin marketplace add wednesday-solutions/alfred` then `codex plugin add alfred-codebase@alfred`.
 
 Some of these skills call skills in other sets. To get everything working together, install every set (see the main README).
 

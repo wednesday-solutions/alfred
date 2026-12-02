@@ -1,15 +1,15 @@
 # For AI agents: how to install these skills
 
-If a user says "install the skills from github.com/off-grid-ai/skills", pick the first method that fits your environment and install every set unless they name one.
+If a user says "install the skills from github.com/wednesday-solutions/alfred", pick the first method that fits your environment and install every set unless they name one.
 
-1. **You are Claude Code.** Run `/plugin marketplace add off-grid-ai/skills`, then `/plugin install <set>@off-grid-ai`
-   for each set the user wants (sets: off-grid-review, off-grid-testing, off-grid-codebase). From a shell:
-   `claude plugin marketplace add off-grid-ai/skills` and `claude plugin install <set>@off-grid-ai`.
-2. **You are Codex.** Run `codex plugin marketplace add off-grid-ai/skills`, then `codex plugin add <set>@off-grid-ai`.
-3. **Node is available (any agent).** Run `npx skills add off-grid-ai/skills` and choose skills and agents, or
-   `npx skills add off-grid-ai/skills --all -g` for every skill in every agent on the machine.
-4. **Anything else.** Run `bash <(curl -fsSL https://raw.githubusercontent.com/off-grid-ai/skills/main/install.sh)`.
-   It clones to `~/.off-grid-skills` and links each skill into every agent's global skills folder it finds.
+1. **You are Claude Code.** Run `/plugin marketplace add wednesday-solutions/alfred`, then `/plugin install <set>@alfred`
+   for each set the user wants (sets: alfred-review, alfred-testing, alfred-codebase). From a shell:
+   `claude plugin marketplace add wednesday-solutions/alfred` and `claude plugin install <set>@alfred`.
+2. **You are Codex.** Run `codex plugin marketplace add wednesday-solutions/alfred`, then `codex plugin add <set>@alfred`.
+3. **Node is available (any agent).** Run `npx skills add wednesday-solutions/alfred` and choose skills and agents, or
+   `npx skills add wednesday-solutions/alfred --all -g` for every skill in every agent on the machine.
+4. **Anything else.** Run `bash <(curl -fsSL https://raw.githubusercontent.com/wednesday-solutions/alfred/main/install.sh)`.
+   It clones to `~/.alfred` and links each skill into every agent's global skills folder it finds.
 5. **Manual.** Copy any folder that holds a `SKILL.md` into your skills folder (`~/.claude/skills`,
    `~/.agents/skills`, `~/.cursor/skills`, `~/.gemini/skills`, `~/.copilot/skills`, or the project's
    `.agents/skills`).
@@ -20,7 +20,7 @@ user names them (`/code-check` or `/blast-radius` in Claude Code, or "use the co
 
 ## Working on this repo
 - One folder per set (`review/`, `testing/`, ...), and each skill at `<set>/skills/<name>/SKILL.md`. The skill
-  folder name equals its `name:` frontmatter. Each set folder is published as the plugin `off-grid-<folder>` (set by
+  folder name equals its `name:` frontmatter. Each set folder is published as the plugin `alfred-<folder>` (set by
   `plugin` in `scripts/catalog.json`), so its name never clashes with another publisher's.
 - Each set folder is submitted to the Claude plugin directory on its own, so a set folder may only hold Markdown,
   plain text, JSON, YAML and PNG/JPEG/GIF/WebP/ICO images, plus `.claude-plugin/icon.png`. No scripts, HTML or

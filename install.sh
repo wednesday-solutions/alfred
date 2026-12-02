@@ -1,17 +1,22 @@
 #!/usr/bin/env bash
 # Install every skill for every agent on this machine, with no Node needed.
 #
-#   curl -fsSL https://raw.githubusercontent.com/off-grid-ai/skills/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/wednesday-solutions/alfred/main/install.sh | bash
 #   bash install.sh             install or update
 #   bash install.sh --uninstall remove the links this script made
 #
-# It keeps one copy in ~/.off-grid-skills (git pull to update) and links each skill into the skills folder of
+# It keeps one copy in ~/.alfred (git pull to update) and links each skill into the skills folder of
 # every agent it finds: Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, OpenCode, Kiro, and any
 # agent that reads ~/.agents/skills.
 set -euo pipefail
 
-REPO="${OFF_GRID_SKILLS_REPO:-https://github.com/off-grid-ai/skills.git}"
-HOME_DIR="${OFF_GRID_SKILLS_HOME:-$HOME/.off-grid-skills}"
+REPO="${ALFRED_REPO:-${OFF_GRID_SKILLS_REPO:-https://github.com/wednesday-solutions/alfred.git}}"
+# Earlier installs live in ~/.off-grid-skills; keep updating that copy so nothing is linked twice.
+if [[ -z "${ALFRED_HOME:-}${OFF_GRID_SKILLS_HOME:-}" && -d "$HOME/.off-grid-skills/.git" && ! -d "$HOME/.alfred" ]]; then
+  HOME_DIR="$HOME/.off-grid-skills"
+else
+  HOME_DIR="${ALFRED_HOME:-${OFF_GRID_SKILLS_HOME:-$HOME/.alfred}}"
+fi
 
 # agent config folder (detect) -> its global skills folder
 TARGETS=(
