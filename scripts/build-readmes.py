@@ -72,19 +72,18 @@ Each playbook is a short file your agent reads before it starts, so it tests eve
 
 {hero}## Free and paid
 
-Alfred is open core. The {total} playbooks in this repo are free forever and yours to keep. Over a hundred and fifty Pro playbooks across product, engineering, marketing, growth and games live in the private [`pro`](pro) submodule. $99, once, gets you every one of them, and Wednesday plans from $199/mo include them.
+Alfred is open core. The {total} playbooks in this repo are free forever and yours to keep. Alfred Pro gets you every paid playbook across product, engineering, marketing, growth and games, as files in the private [`pro`](pro) submodule and run for you by connected Alfred. It's [$49 a month at the Christmas sale](https://buy.stripe.com/aFaeVc6dr6qV5gD382gEg0a), normally $199, and you keep $49 for as long as you stay.
 
-| | This repo | Alfred, connected | Wednesday plans |
+| | This repo | Alfred, connected | [Alfred Pro: $49 a month at the Christmas sale (normally $199)](https://buy.stripe.com/aFaeVc6dr6qV5gD382gEg0a) |
 | --- | --- | --- | --- |
 | The {total} playbooks below, as files you own | Free | Free | Included |
 | Every Pro playbook listed with what it does | | Free | Included |
-| Every Pro playbook across product, engineering, marketing and growth (the [`pro`](pro) submodule) | | $99 once, for all of them | Included |
-| Whole jobs from one line, like fixing the bug that keeps coming back or getting your first paying customers | | With Pro | Included |
-| Wednesday's team working with you, or running it for you | | | From $199/mo |
+| Every Pro playbook, as files in the private [`pro`](pro) submodule and run for you | | | Included |
+| Whole jobs from one line, like fixing the bug that keeps coming back or getting your first paying customers | | | Included |
 
-Once you have Pro, the install script below picks it up for you, and so do `git clone --recursive` and `git submodule update --init`. Without it, everything here still installs and works.
+Once you have Pro, the install script below picks up the `pro` submodule for you, and so do `git clone --recursive` and `git submodule update --init`. Without it, everything here still installs and works.
 
-[Get Alfred Pro →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · [See the plans →](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=alfred-repo)
+[Get Alfred Pro for $49 a month →](https://buy.stripe.com/aFaeVc6dr6qV5gD382gEg0a) · [Connect Alfred free →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · [Want Wednesday's team on it? See the plans →](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=alfred-repo)
 
 ## Connect Alfred in a minute
 
