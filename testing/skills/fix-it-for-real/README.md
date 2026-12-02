@@ -9,4 +9,4 @@ Use it when:
 - Your agent hand-codes something an engine or library already does.
 - Several agent sessions commit to one checkout and keep undoing each other.
 
-Try it: "The units keep walking through buildings. Fix the real problem, not this one case."
+Try it: "The list keeps jumping when new items load. Fix the real problem, not this one case."

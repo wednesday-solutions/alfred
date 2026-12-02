@@ -129,5 +129,5 @@ Also: the coverage scripts wrap `npm test`, so define your test runner (`node --
 
 Generalized from the gate-green configs of a production web app (`.dependency-cruiser.js`,
 `.jscpd.json`, `.c8rc.json`, `.githooks/pre-push`, `.github/workflows/ci.yml`,
-`package.json` scripts) and two public baselines: `wednesday-solutions/react-template`
-(web) and `wednesday-solutions/react-native-template` (React Native).
+`package.json` scripts) and two baselines: your web template repo and your React Native template repo, if you
+have them (otherwise the public eslint, airbnb and React Native community configs).
