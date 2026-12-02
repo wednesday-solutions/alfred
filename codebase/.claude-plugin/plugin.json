@@ -12,10 +12,10 @@
   "keywords": [
     "agent-skills",
     "audit-a-module",
-    "blast-radius",
     "deploy-without-fear",
     "learn-this-codebase",
     "plan-from-scratch",
+    "see-what-a-change-breaks",
     "stay-in-the-lines",
     "tests-for-old-code"
   ],

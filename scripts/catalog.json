@@ -59,7 +59,7 @@
           "Ask anything about a codebase you've never seen, and get answers with the file and line."
         ],
         [
-          "blast-radius",
+          "see-what-a-change-breaks",
           "See everything a change will break before it's made. Risky edits wait for your yes."
         ],
         [

@@ -210,9 +210,9 @@ It links every skill into each agent it finds on your machine. Run it again to u
 
 > *"/test-like-a-user the checkout flow"*
 
-**[blast-radius](%(br)s): know what a change breaks before you make it.** It finds everything that depends on the file or function you're about to touch, scores the risk, and stops for your yes when it's high.
+**[see-what-a-change-breaks](%(br)s): know what a change breaks before you make it.** It finds everything that depends on the file or function you're about to touch, scores the risk, and stops for your yes when it's high.
 
-> *"/blast-radius before I change the auth middleware"*
+> *"/see-what-a-change-breaks before I change the auth middleware"*
 
 **[safe-to-merge](%(stm)s): pull requests that are actually ready.** It audits the diff, answers every review comment, fixes behind the checks and re-reviews until nothing blocking is left.
 
@@ -238,6 +238,6 @@ Or paste "Install Alfred from github.com/wednesday-solutions/alfred" into your a
 - MIT licensed. Third-party files keep their own licenses (see `NOTICE` files).
 
 Made by [Wednesday Solutions](https://www.wednesday.is/?utm_source=github&utm_medium=alfred-repo), the AI-native product studio that runs its own products on Alfred. Star the repo to get new playbooks as they ship. Comparing your options? [The best ways to build and grow your app with AI in 2026](https://github.com/wednesday-solutions/awesome-ai-product-studios).
-""" % dict(tlu=where["test-like-a-user"], br=where["blast-radius"], stm=where["safe-to-merge"])
+""" % dict(tlu=where["test-like-a-user"], br=where["see-what-a-change-breaks"], stm=where["safe-to-merge"])
 open(os.path.join(ROOT, "README.md"), "w").write(readme)
 print("README +", len(sets), "set READMEs,", total, "skills")
