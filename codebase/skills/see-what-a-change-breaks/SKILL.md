@@ -1,5 +1,5 @@
 ---
-name: blast-radius
+name: see-what-a-change-breaks
 description: Before editing a file or symbol, find everything that depends on it, score how risky the change is, and stop for approval when it's high. Use before changing a shared function, type, API, schema or config, or when the user asks "is it safe to change this", "what breaks if I change X" or "what's the blast radius".
 ---
 

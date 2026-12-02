@@ -156,9 +156,9 @@ It links every skill into each agent it finds on your machine. Run it again to u
 
 > *"/test-like-a-user the checkout flow"*
 
-**[blast-radius](codebase/skills/blast-radius): know what a change breaks before you make it.** It finds everything that depends on the file or function you're about to touch, scores the risk, and stops for your yes when it's high.
+**[see-what-a-change-breaks](codebase/skills/see-what-a-change-breaks): know what a change breaks before you make it.** It finds everything that depends on the file or function you're about to touch, scores the risk, and stops for your yes when it's high.
 
-> *"/blast-radius before I change the auth middleware"*
+> *"/see-what-a-change-breaks before I change the auth middleware"*
 
 **[safe-to-merge](review/skills/safe-to-merge): pull requests that are actually ready.** It audits the diff, answers every review comment, fixes behind the checks and re-reviews until nothing blocking is left.
 
@@ -199,7 +199,7 @@ You inherit a codebase nobody fully understands, and every change is a guess. Yo
 | Skill | What you get |
 | --- | --- |
 | [**learn-this-codebase**](codebase/skills/learn-this-codebase) | Ask anything about a codebase you've never seen, and get answers with the file and line. |
-| [**blast-radius**](codebase/skills/blast-radius) | See everything a change will break before it's made. Risky edits wait for your yes. |
+| [**see-what-a-change-breaks**](codebase/skills/see-what-a-change-breaks) | See everything a change will break before it's made. Risky edits wait for your yes. |
 | [**tests-for-old-code**](codebase/skills/tests-for-old-code) | Tests for code that never had any, each one run and passing before you see it. |
 | [**audit-a-module**](codebase/skills/audit-a-module) | Find out whether to refactor, rewrite or leave a module alone, on one screen. |
 | [**stay-in-the-lines**](codebase/skills/stay-in-the-lines) | Your architecture stays the way you drew it, because every change gets checked against your rules. |
