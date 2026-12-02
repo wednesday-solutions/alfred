@@ -18,13 +18,14 @@ Each playbook is a short file your agent reads before it starts, so it tests eve
 
 ## Free and paid
 
-Alfred is open core. The 15 playbooks in this repo are free forever and yours to keep. Over a hundred and fifty Pro playbooks across product, engineering, marketing, growth and games live in the private [`pro`](pro) submodule, and you get them with Alfred's paid playbooks at $99 each, once, or on a Wednesday plan from $199/mo.
+Alfred is open core. The 15 playbooks in this repo are free forever and yours to keep. Over a hundred and fifty Pro playbooks across product, engineering, marketing, growth and games live in the private [`pro`](pro) submodule. $99, once, gets you every one of them, and Wednesday plans from $199/mo include them.
 
 | | This repo | Alfred, connected | Wednesday plans |
 | --- | --- | --- | --- |
 | The 15 playbooks below, as files you own | Free | Free | Included |
-| Whole jobs from one line, like fixing the bug that keeps coming back or getting your first paying customers | | Free to start | Included |
-| Pro playbooks across product, engineering, marketing and growth (the [`pro`](pro) submodule) | | $99 each, once | Included |
+| Every Pro playbook listed with what it does | | Free | Included |
+| Every Pro playbook across product, engineering, marketing and growth (the [`pro`](pro) submodule) | | $99 once, for all of them | Included |
+| Whole jobs from one line, like fixing the bug that keeps coming back or getting your first paying customers | | With Pro | Included |
 | Wednesday's team working with you, or running it for you | | | From $199/mo |
 
 Once you have Pro, the install script below picks it up for you, and so do `git clone --recursive` and `git submodule update --init`. Without it, everything here still installs and works.
