@@ -72,16 +72,18 @@ Each playbook is a short file your agent reads before it starts, so it tests eve
 
 {hero}## Free and paid
 
-Alfred is open core. The playbooks in this repo are free forever and yours to keep. Connect Alfred to get the rest.
+Alfred is open core. The {total} playbooks in this repo are free forever and yours to keep. Over a hundred and fifty Pro playbooks across product, engineering, marketing, growth and games live in the private [`pro`](pro) submodule, and you get them with Alfred's paid playbooks at $99 each, once, or on a Wednesday plan from $199/mo.
 
 | | This repo | Alfred, connected | Wednesday plans |
 | --- | --- | --- | --- |
 | The {total} playbooks below, as files you own | Free | Free | Included |
 | Whole jobs from one line, like fixing the bug that keeps coming back or getting your first paying customers | | Free to start | Included |
-| Playbooks across product, engineering, marketing and growth | | $99 each, once | Included |
+| Pro playbooks across product, engineering, marketing and growth (the [`pro`](pro) submodule) | | $99 each, once | Included |
 | Wednesday's team working with you, or running it for you | | | From $199/mo |
 
-[Connect Alfred free →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · [See the plans →](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=alfred-repo)
+Once you have Pro, the install script below picks it up for you, and so do `git clone --recursive` and `git submodule update --init`. Without it, everything here still installs and works.
+
+[Get Alfred Pro →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · [See the plans →](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=alfred-repo)
 
 ## Connect Alfred in a minute
 

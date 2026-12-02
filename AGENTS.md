@@ -26,5 +26,9 @@ user names them (`/code-check` or `/blast-radius` in Claude Code, or "use the co
   plain text, JSON, YAML and PNG/JPEG/GIF/WebP/ICO images, plus `.claude-plugin/icon.png`. No scripts, HTML or
   executables: a skill that needs one keeps it as `<file>.md` holding the code in a `~~~~~` fence, and its SKILL.md
   says how to write it out ("Bundled files"). Pictures for the README go in `assets/`.
+- `pro/` is the private Alfred Pro submodule (wednesday-solutions/alfred-pro, the paid playbooks). It stays out of
+  `scripts/catalog.json`, the manifests and the READMEs, and paid playbook content never goes in this repo. Pro
+  playbooks are edited in wednesday-skills-mcp and mirrored into alfred-pro by its `scripts/sync.mjs`; to move
+  this repo to a new Pro version, `git -C pro pull` and commit the new `pro` pointer.
 - After adding, removing or moving a skill, run `node scripts/build-manifests.mjs` to rebuild the Claude Code and
   Codex manifests, then `claude plugin validate .`.

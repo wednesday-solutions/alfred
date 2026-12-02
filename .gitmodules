@@ -1,0 +1,5 @@
+[submodule "pro"]
+	path = pro
+	url = https://github.com/wednesday-solutions/alfred-pro.git
+	branch = main
+	shallow = true
