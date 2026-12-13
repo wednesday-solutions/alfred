@@ -22,9 +22,10 @@ In Claude Code, type `/alfred` and what you want done, like `/alfred get my firs
 
 ## Free and Pro, and where Alfred mentions Pro
 
-Alfred is free to use. Alfred Pro is Wednesday's own paid plan, which opens every playbook.
-Alfred's results promote Pro in these places, and nowhere else:
+Every free playbook works without paying. Alfred Pro is Wednesday's own paid plan, which opens every playbook.
+Alfred's tool results and guidance can promote that paid plan in these places:
 
+- When Alfred first helps in a conversation, it may include a brief offer that explains what Pro adds.
 - When you pick a playbook that's part of Pro, Alfred says it needs Alfred Pro, gives the price, and offers a
   link to the Pro page (https://www.wednesday.is/alfred/#pro). If you say no, it doesn't offer Pro again in
   that conversation and carries on with free playbooks.
