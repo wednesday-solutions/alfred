@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alfred": {
+      "type": "http",
+      "url": "https://www.wednesday.is/api/mcp"
+    }
+  }
+}
