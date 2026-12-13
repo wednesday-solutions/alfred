@@ -1,7 +1,7 @@
 {
   "name": "alfred-by-wednesday",
   "displayName": "Alfred by Wednesday",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Hand your AI the whole job, from the first line of code to paying customers, with the playbooks Wednesday used to grow its own products.",
   "author": {
     "name": "Wednesday",
@@ -9,6 +9,8 @@
   },
   "homepage": "https://www.wednesday.is/alfred/",
   "privacyPolicyUrl": "https://www.wednesday.is/privacy-policy/",
+  "supportUrl": "https://www.wednesday.is/contact-us/",
+  "documentationUrl": "https://www.wednesday.is/alfred/",
   "repository": "https://github.com/wednesday-solutions/alfred",
   "license": "MIT",
   "keywords": ["marketing", "product", "engineering", "growth", "playbooks"]
