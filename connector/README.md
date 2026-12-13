@@ -10,6 +10,8 @@ needs in one go, shows you the plan, then does the work a step at a time and che
 Server address: `https://www.wednesday.is/api/mcp`. Sign in with your email or Google when Claude asks.
 Setup for Claude, Claude Code, ChatGPT, Cursor and Codex, with videos: https://www.wednesday.is/alfred/#add
 
+In Claude Code, type `/alfred` and what you want done, like `/alfred get my first paying customers`. Anywhere else, say "Use Alfred to" and what you want.
+
 ## What it can do
 
 - `alfred`: takes a goal in plain words and runs the right playbooks for it, step by step.
