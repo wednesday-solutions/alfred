@@ -30,6 +30,19 @@ const sets = catalog.sets
     return { dir, name, skills, pitch };
   });
 
+// The Alfred connector: a Claude Code plugin with no skills, only the hosted Alfred MCP server (191 playbooks)
+// and the /alfred command. Listed in the Claude marketplace so the same install line that adds the free sets
+// also connects Alfred; it signs in on first use. Its own manifest in connector/ is kept by hand (the Claude
+// directory reviews it), so this script only lists it.
+const connector = {
+  name: 'alfred-by-wednesday',
+  source: './connector',
+  description: 'Connect Alfred: 191 playbooks across product, engineering, marketing and growth, run step by step in your chat. Sign in once, free to start.',
+  category: 'productivity',
+  tags: ['mcp', 'claude-code', 'playbooks'],
+  homepage: 'https://www.wednesday.is/alfred/?utm_source=github&utm_medium=plugin',
+};
+
 const write = (rel, obj) => {
   const p = path.join(root, rel);
   fs.mkdirSync(path.dirname(p), { recursive: true });
@@ -63,7 +76,7 @@ write('.claude-plugin/marketplace.json', {
     category: 'productivity',
     tags: ['agent-skills', 'claude-code', 'codex'],
     homepage: 'https://github.com/wednesday-solutions/alfred',
-  })),
+  })).concat(connector),
 });
 
 write('.agents/plugins/marketplace.json', {
