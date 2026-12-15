@@ -96,3 +96,13 @@ echo "Installed $(skills | wc -l | tr -d ' ') skills${pro_note} into ${#agents[@
 printf '  %s\n' "${agents[@]}"
 echo "Update any time: bash $HOME_DIR/install.sh"
 echo "Try it in your agent: \"Use test-like-a-user on the checkout flow.\""
+echo
+echo "These are 15 of Alfred's playbooks. The other 176 (get your first customers, get found on Google and"
+echo "in ChatGPT, price it, ship it) come with Alfred itself, free to start. Connect it in one line:"
+if command -v claude >/dev/null 2>&1; then
+  echo "  claude mcp add --transport http alfred https://www.wednesday.is/api/mcp"
+fi
+if command -v codex >/dev/null 2>&1; then
+  echo "  codex mcp add alfred --url https://www.wednesday.is/api/mcp && codex mcp login alfred"
+fi
+echo "  Claude, ChatGPT, Cursor and the rest: https://www.wednesday.is/alfred/?utm_source=github&utm_medium=install-sh#add"

@@ -41,6 +41,18 @@
         "codex"
       ],
       "homepage": "https://github.com/wednesday-solutions/alfred"
+    },
+    {
+      "name": "alfred-by-wednesday",
+      "source": "./connector",
+      "description": "Connect Alfred: 191 playbooks across product, engineering, marketing and growth, run step by step in your chat. Sign in once, free to start.",
+      "category": "productivity",
+      "tags": [
+        "mcp",
+        "claude-code",
+        "playbooks"
+      ],
+      "homepage": "https://www.wednesday.is/alfred/?utm_source=github&utm_medium=plugin"
     }
   ]
 }
