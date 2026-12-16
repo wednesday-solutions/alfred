@@ -18,9 +18,9 @@ Each playbook is a short file your agent reads before it starts, so it tests eve
 
 ## Free and paid
 
-Alfred is open core. The 15 playbooks in this repo are free forever and yours to keep. Alfred Pro gets you every paid playbook across product, engineering, marketing, growth and games, as files in the private [`pro`](pro) submodule and run for you by connected Alfred. It's [$49 a month at the Christmas sale](https://buy.stripe.com/28EcN49pDdTn4cz4c6gEg09?prefilled_promo_code=ALFREDXMAS), normally $199, and you keep $49 for as long as you stay.
+Alfred is open core. The 15 playbooks in this repo are free forever and yours to keep. Alfred Pro gets you every paid playbook across product, engineering, marketing, growth and games, as files in the private [`pro`](pro) submodule and run for you by connected Alfred. It's [$19.99, paid once and yours for life](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro), at the Christmas price until 31 Dec. After that, new buyers pay $199 a month.
 
-| | This repo | Alfred, connected | [Alfred Pro: $49 a month at the Christmas sale (normally $199)](https://buy.stripe.com/28EcN49pDdTn4cz4c6gEg09?prefilled_promo_code=ALFREDXMAS) |
+| | This repo | Alfred, connected | [Alfred Pro: $19.99 once at the Christmas price (normally $199 a month)](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro) |
 | --- | --- | --- | --- |
 | The 15 playbooks below, as files you own | Free | Free | Included |
 | Every Pro playbook listed with what it does | | Free | Included |
@@ -29,7 +29,7 @@ Alfred is open core. The 15 playbooks in this repo are free forever and yours to
 
 Once you have Pro, the install script below picks up the `pro` submodule for you, and so do `git clone --recursive` and `git submodule update --init`. Without it, everything here still installs and works.
 
-[Get Alfred Pro for $49 a month →](https://buy.stripe.com/28EcN49pDdTn4cz4c6gEg09?prefilled_promo_code=ALFREDXMAS) · [Connect Alfred free →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · [Want Wednesday's team on it? See the plans →](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=alfred-repo)
+[Get Alfred Pro for $19.99 once →](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro) · [Connect Alfred free →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · [Want Wednesday's team on it? See the plans →](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=alfred-repo)
 
 ## Connect Alfred in a minute
 
@@ -125,21 +125,13 @@ Or run it yourself:
 npx skills add wednesday-solutions/alfred
 ```
 
-Then connect Alfred itself, free, so your agent gets the other 176 playbooks (first customers, Google and ChatGPT, pricing, launch):
-
-```bash
-claude mcp add --transport http alfred https://www.wednesday.is/api/mcp
-```
-
-Claude, ChatGPT, Cursor and Codex: [one-minute setup with videos](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-readme-install#add).
-
 <details>
 <summary>Other ways: Claude Code plugin, Codex plugin, no Node</summary>
 
 **Claude Code**
 ```bash
 claude plugin marketplace add wednesday-solutions/alfred
-for s in alfred-review alfred-testing alfred-codebase alfred-by-wednesday; do claude plugin install $s@alfred; done
+for s in alfred-review alfred-testing alfred-codebase; do claude plugin install $s@alfred; done
 ```
 
 **Codex**
@@ -148,7 +140,7 @@ codex plugin marketplace add wednesday-solutions/alfred
 for s in alfred-review alfred-testing alfred-codebase; do codex plugin add $s@alfred; done
 ```
 
-Each set is its own plugin, so you can drop any you don't want. `alfred-by-wednesday` connects Alfred itself (all 191 playbooks and the `/alfred` command); type `/mcp`, pick `alfred` and sign in once. Skills call each other across sets, so installing all 3 is the safe choice.
+Each set is its own plugin, so you can drop any you don't want. Skills call each other across sets, so installing all 3 is the safe choice.
 
 **Any agent, no Node**
 ```bash
@@ -221,14 +213,6 @@ npx skills add wednesday-solutions/alfred
 ```
 
 Or paste "Install Alfred from github.com/wednesday-solutions/alfred" into your agent.
-
-Then connect Alfred itself, free, so your agent gets the other 176 playbooks (first customers, Google and ChatGPT, pricing, launch):
-
-```bash
-claude mcp add --transport http alfred https://www.wednesday.is/api/mcp
-```
-
-Claude, ChatGPT, Cursor and Codex: [one-minute setup with videos](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-readme-install#add).
 
 ## Good to know
 
