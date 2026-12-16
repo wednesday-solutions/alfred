@@ -125,13 +125,21 @@ Or run it yourself:
 npx skills add wednesday-solutions/alfred
 ```
 
+Then connect Alfred itself, free, so your agent gets the other 176 playbooks (first customers, Google and ChatGPT, pricing, launch):
+
+```bash
+claude mcp add --transport http alfred https://www.wednesday.is/api/mcp
+```
+
+Claude, ChatGPT, Cursor and Codex: [one-minute setup with videos](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-readme-install#add).
+
 <details>
 <summary>Other ways: Claude Code plugin, Codex plugin, no Node</summary>
 
 **Claude Code**
 ```bash
 claude plugin marketplace add wednesday-solutions/alfred
-for s in alfred-review alfred-testing alfred-codebase; do claude plugin install $s@alfred; done
+for s in alfred-review alfred-testing alfred-codebase alfred-by-wednesday; do claude plugin install $s@alfred; done
 ```
 
 **Codex**
@@ -140,7 +148,7 @@ codex plugin marketplace add wednesday-solutions/alfred
 for s in alfred-review alfred-testing alfred-codebase; do codex plugin add $s@alfred; done
 ```
 
-Each set is its own plugin, so you can drop any you don't want. Skills call each other across sets, so installing all 3 is the safe choice.
+Each set is its own plugin, so you can drop any you don't want. `alfred-by-wednesday` connects Alfred itself (all 191 playbooks and the `/alfred` command); type `/mcp`, pick `alfred` and sign in once. Skills call each other across sets, so installing all 3 is the safe choice.
 
 **Any agent, no Node**
 ```bash
@@ -213,6 +221,14 @@ npx skills add wednesday-solutions/alfred
 ```
 
 Or paste "Install Alfred from github.com/wednesday-solutions/alfred" into your agent.
+
+Then connect Alfred itself, free, so your agent gets the other 176 playbooks (first customers, Google and ChatGPT, pricing, launch):
+
+```bash
+claude mcp add --transport http alfred https://www.wednesday.is/api/mcp
+```
+
+Claude, ChatGPT, Cursor and Codex: [one-minute setup with videos](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-readme-install#add).
 
 ## Good to know
 
