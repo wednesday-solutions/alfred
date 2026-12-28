@@ -18,9 +18,9 @@ Each playbook is a short file your agent reads before it starts, so it tests eve
 
 ## Free and paid
 
-Alfred is open core. The 15 playbooks in this repo are free forever and yours to keep. Alfred Pro gets you every paid playbook across product, engineering, marketing, growth and games, as files in the private [`pro`](pro) submodule and run for you by connected Alfred. It's [$19.99, paid once and yours for life](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro), at the Christmas price until 31 Dec. After that, new buyers pay $199 a month.
+Alfred is open core. The 15 playbooks in this repo are free forever and yours to keep. Alfred Pro gets you every paid playbook across product, engineering, marketing, growth and games, as files in the private [`pro`](pro) submodule and run for you by connected Alfred. It's [$19 lifetime, down from $149, paid once and yours for life](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro).
 
-| | This repo | Alfred, connected | [Alfred Pro: $19.99 once at the Christmas price (normally $199 a month)](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro) |
+| | This repo | Alfred, connected | [Alfred Pro: $19 lifetime, down from $149](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro) |
 | --- | --- | --- | --- |
 | The 15 playbooks below, as files you own | Free | Free | Included |
 | Every Pro playbook listed with what it does | | Free | Included |
@@ -29,7 +29,7 @@ Alfred is open core. The 15 playbooks in this repo are free forever and yours to
 
 Once you have Pro, the install script below picks up the `pro` submodule for you, and so do `git clone --recursive` and `git submodule update --init`. Without it, everything here still installs and works.
 
-[Get Alfred Pro for $19.99 once →](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro) · [Connect Alfred free →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · [Want Wednesday's team on it? See the plans →](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=alfred-repo)
+[Get Alfred Pro for $19 lifetime →](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=alfred-repo#pro) · [Connect Alfred free →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · [Want Wednesday's team on it? See the plans →](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=alfred-repo)
 
 ## Connect Alfred in a minute
 
